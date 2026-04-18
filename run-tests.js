@@ -1,4 +1,5 @@
 //@ts-check
+// test change
 
 const path = require('path')
 const _glob = require('glob')
